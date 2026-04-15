@@ -1,0 +1,7 @@
+age,sex,bmi,children,smoker,region,charges,insuranceclaim
+25,male,22.4,0,no,southwest,16884,0
+30,female,28.7,1,yes,southeast,17235,1
+45,male,33.2,2,no,northwest,44492,0
+50,female,30.1,3,yes,northeast,23045,1
+35,male,27.8,1,no,southeast,12084,0
+40,female,31.5,2,yes,southwest,29834,1
